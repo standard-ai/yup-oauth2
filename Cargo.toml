@@ -1,6 +1,6 @@
 [package]
 
-name = "yup-oauth2"
+name = "standard-yup-oauth2"
 version = "12.1.2-1"
 authors = ["Sebastian Thiel <byronimo@gmail.com>", "Lewin Bormann <lbo@spheniscida.de>"]
 repository = "https://github.com/dermesser/yup-oauth2"
